@@ -1,0 +1,38 @@
+*{box-sizing:border-box}
+body{margin:0;background:#faf8f4;color:#1b1b1b;font:400 17px/1.75 'Segoe UI','Noto Sans Hebrew','Noto Sans Arabic',Tahoma,Arial,sans-serif;overflow-wrap:break-word}
+.wrap{width:min(100% - 36px,820px);margin-inline:auto}
+a{color:#a94e12}
+.top{border-bottom:1px solid #e7e1d8}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-block:16px}
+.brand img{display:block;width:174px;height:auto}
+.langs{display:flex;gap:6px}
+.langs button{font:700 14px/1.2 'Segoe UI',Tahoma,Arial,sans-serif;min-height:40px;padding:0 12px;border:1px solid #dbd6cd;border-radius:12px;background:#fff;color:#222;cursor:pointer}
+.langs button[aria-pressed="true"]{background:#211d19;border-color:#211d19;color:#fff}
+a:focus-visible,button:focus-visible{outline:2px solid #ef8b43;outline-offset:2px}
+main{padding-block:34px 64px}
+article,.docs{display:none}
+html[lang="he"] article[lang="he"],html[lang="ar"] article[lang="ar"],html[lang="en"] article[lang="en"]{display:block}
+html[lang="he"] .docs[data-lang="he"],html[lang="ar"] .docs[data-lang="ar"],html[lang="en"] .docs[data-lang="en"]{display:flex}
+h1{font-size:clamp(29px,6vw,44px);line-height:1.2;margin:0 0 18px}
+h2{font-size:22px;line-height:1.35;margin:38px 0 10px}
+h3{font-size:18px;margin:24px 0 6px}
+p{margin:0 0 14px}
+ul{margin:0 0 14px;padding-inline-start:22px}
+li{margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:#fff;margin:0 0 18px;font-size:15px;line-height:1.6}
+th,td{border:1px solid #e7e1d8;padding:10px 12px;text-align:start;vertical-align:top}
+th{background:#f3efe9}
+footer{background:#151916;color:#f0f2ed;padding-block:30px;font-size:15px}
+.docs{flex-wrap:wrap;gap:10px 22px}
+footer a{color:#f0f2ed;font-weight:700}
+footer a:hover,footer a[aria-current]{color:#ff9c4c}
+footer p{margin:18px 0 0;text-align:start}
+@media(max-width:600px){
+body{font-size:16px}
+.brand img{width:143px}
+thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+table,tbody,tr,td{display:block}
+tr{border:1px solid #e7e1d8;border-radius:12px;margin-bottom:10px;overflow:hidden}
+td{border:0;padding:6px 12px}
+td::before{content:attr(data-label);display:block;font-size:12px;font-weight:700;color:#68665f}
+}
